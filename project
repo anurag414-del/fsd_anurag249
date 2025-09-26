@@ -1,0 +1,61 @@
+import java.util.Scanner;
+
+public class QuizApp {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int score = 0;
+
+        System.out.println("===== Welcome to Java Quiz =====");
+        System.out.println("Rules: Each correct answer = 1 point\n");
+
+        // Question 1
+        System.out.println("Q1. Who invented Java?");
+        System.out.println("a) James Gosling");
+        System.out.println("b) Dennis Ritchie");
+        System.out.println("c) Bjarne Stroustrup");
+        System.out.print("Your answer: ");
+        char ans1 = sc.next().charAt(0);
+
+        if(ans1 == 'a' || ans1 == 'A') {
+            score++;
+        }
+
+        // Question 2
+        System.out.println("\nQ2. Which company owns Java now?");
+        System.out.println("a) Microsoft");
+        System.out.println("b) Oracle");
+        System.out.println("c) Sun Microsystems");
+        System.out.print("Your answer: ");
+        char ans2 = sc.next().charAt(0);
+
+        if(ans2 == 'b' || ans2 == 'B') {
+            score++;
+        }
+
+        // Question 3
+        System.out.println("\nQ3. Which keyword is used to inherit a class in Java?");
+        System.out.println("a) this");
+        System.out.println("b) super");
+        System.out.println("c) extends");
+        System.out.print("Your answer: ");
+        char ans3 = sc.next().charAt(0);
+
+        if(ans3 == 'c' || ans3 == 'C') {
+            score++;
+        }
+
+        // Final Result
+        System.out.println("\n===== Quiz Finished =====");
+        System.out.println("Your Score: " + score + "/3");
+
+        if(score == 3) {
+            System.out.println("Excellent! 🎉");
+        } else if(score == 2) {
+            System.out.println("Good job 👍");
+        } else {
+            System.out.println("Keep practicing! 💪");
+        }
+
+        sc.close();
+    }
+}

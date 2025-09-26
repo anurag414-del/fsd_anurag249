@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Arima:wght@700&display=swap');
+body {
+  margin: 0;
+  font-family: 'Arima', cursive;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background-color: lightblue;
+    padding: 10px;
+    color: white;
+    text-align: center;
+    font-family:'Arima',cursive;
+}
+h1 {
+  margin: 0;
+  font-size: 24px;
+}
+main {
+    flex: 1;
+  padding: 20px;
+}
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+.social-icons a {
+  text-decoration: none;
+  color: inherit;
+}
+.social-icons a.youtube {
+  color: red;
+}
+.social-icons a.github {
+  color: black;
+}
+.social-icons a.linkedin {
+  color: #0077b5;
+}
